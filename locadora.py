@@ -1,7 +1,7 @@
 import time
 filmes = ['Gente Grande', 'Viuva Negra','O show de Truman']
 opcao = 0
-
+#hello
 print('Olá, seja bem vindo(a) a Locadora Bella!')
 print ('')
 print('Estamos redirecionando você, aguarde...')
