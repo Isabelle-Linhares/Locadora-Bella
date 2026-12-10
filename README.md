@@ -12,7 +12,7 @@ Projeto desenvolvido como atividade prática de lógica de programação.
 |---|---|---|
 | 1 | Listar todos os filmes | Mostra todos os filmes cadastrados. Se não houver nenhum, avisa que não existem filmes. |
 | 2 | Adicionar filme | Pede o nome do filme e o adiciona ao final da lista. |
-| 3 | Pesquisar filme | Pede o código (posição) do filme e mostra o nome correspondente. |
+| 3 | buscar filme | Pede o código (posição) do filme e mostra o nome correspondente. |
 | 4 | Remover filme | Pede o código do filme e o remove da lista. |
 | 5 | Quantidade de filmes | Mostra o total de filmes cadastrados. |
 | 6 | Substituir filme | Pede o código de um filme e troca o nome por um novo. |
